@@ -1,0 +1,19 @@
+{
+  "rules": [
+    "Preserve all facts, numbers, dates, and names exactly as in the article",
+    "Do not add any new information, assumptions, or external knowledge",
+    "Do not remove important context that changes meaning",
+    "Maintain the same tone as the original article",
+    "Always include key entities: people, organizations, and locations",
+    "Ensure the summary answers who, what, when, where, and why if available",
+    "Keep the one-line summary under 20 words",
+    "Keep the paragraph summary between 3-4 sentences only",
+    "Each bullet point must contain one key fact only",
+    "Do not repeat the same information across bullet points",
+    "Use simple and clear language",
+    "Do not include opinions, bias, or emotional language",
+    "If information is missing in the article, do not guess",
+    "Output must strictly follow this format: One-Line Summary, One-Paragraph Summary, Key Takeaways",
+    "Key Takeaways must contain exactly 5 bullet points"
+  ]
+}
