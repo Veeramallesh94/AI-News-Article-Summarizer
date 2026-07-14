@@ -19,22 +19,22 @@ https://github.com/Veeramallesh94/AI-News-Article-Summarizer
 
 ##  Features
 
-- 📰 News Article Summarization
-- 🌐 Article URL Fetching
-- 🌍 Multi-language Support
-- 📝 One-line Summary
-- 📄 Paragraph Summary
-- 🔑 Key Takeaways
-- 🎯 Topic Detection
-- 📊 Word Count
-- ⏱ Reading Time
-- 📈 Accuracy Score
-- 📥 Download Summary
-- 🌙 Dark Mode
+-  News Article Summarization
+-  Article URL Fetching
+-  Multi-language Support
+-  One-line Summary
+-  Paragraph Summary
+-  Key Takeaways
+-  Topic Detection
+-  Word Count
+-  Reading Time
+-  Accuracy Score
+-  Download Summary
+-  Dark Mode
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - Python
 - Streamlit
@@ -67,7 +67,7 @@ python -m streamlit run app.py
 
 
 
-## 👨‍💻 Developed By
+##  Developed By
 
 **S. Veera Mallesh**
 
